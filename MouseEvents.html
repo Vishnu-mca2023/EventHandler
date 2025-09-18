@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mouse Event Handlers</title>
+</head>
+<body>
+  <h2>Mouse Events Example</h2>
+
+
+  <button id="btn">Click Me</button>
+
+  <div id="box" 
+       style="width:200px; height:100px; background:lightblue; margin-top:20px; text-align:center; line-height:100px;">
+       Hover / Move Mouse Here
+  </div>
+
+  <script>
+    const btn = document.getElementById("btn");
+    const box = document.getElementById("box");
+
+    btn.onclick = () => alert("Button clicked!");
+    box.onmouseover = () => box.style.background = "lightgreen";
+    box.onmouseout = () => box.style.background = "lightblue";
+    box.onmousemove = () => box.textContent = "Mouse is moving inside!";
+    box.onmousedown = () => box.style.background = "orange";
+    box.onmouseup = () => box.style.background = "pink";
+  </script>
+</body>
+</html>
